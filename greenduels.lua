@@ -1,4 +1,4 @@
-repeat task.wait() until game:IsLoaded()
+local VYSE_HIT_DIST = 5repeat task.wait() until game:IsLoaded()
 -- ============================================================
 -- OPIUM HUB - GREEN DUELS STYLE
 -- Complete redesign with card-based UI
